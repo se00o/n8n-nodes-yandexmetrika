@@ -1,0 +1,127 @@
+
+Информация о метке
+
+Возвращает информацию об указанной метке.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/label/{labelId}
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+labelId
+
+
+Type: integer
+Идентификатор метки, информацию о которой вы хотите получить.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "label": {
+    "id": 0,
+    "name": "example"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+label
+
+
+Type: Label
+Метка.
+Example
+        {
+  "id": 0,
+  "name": "example"
+}
+
+
+        
+
+
+
+
+
+Label
+Метка.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор метки.
+
+
+
+
+name
+
+
+Type: string
+Имя метки.
+Min length: 0
+Max length: 255
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "name": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

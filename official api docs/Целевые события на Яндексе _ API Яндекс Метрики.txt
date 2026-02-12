@@ -1,0 +1,32 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+vacuum
+
+
+Целевые события на Яндексе
+
+
+ym:s:vacuumSurface, ym:s:vacuumOrganization, ym:s:vacuumEvent
+
+
+ym:s:vacuumevents, ym:s:visits, ym:s:vacuumusers, ym:s:vacuumeventsPerUser
+
+
+
+

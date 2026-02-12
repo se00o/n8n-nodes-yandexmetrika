@@ -1,0 +1,235 @@
+
+Список загрузок расходов
+
+Возвращает список загрузок расходов на рекламу.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/expense/uploadings
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, для которого вы хотите получить список загрузок расходов.
+
+
+
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+limit
+
+
+Type: integer
+Количество загрузок, которые вы хотите получить.
+Default: 10000
+
+
+
+
+offset
+
+
+Type: integer
+Порядковый номер загрузки, с которой начнется выдача списка загрузок. Первая загрузка имеет номер 0.
+Default: 0
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "uploadings": [
+    {
+      "id": 0,
+      "create_time": "2025-01-01T00:00:00Z",
+      "source_quantity": 0,
+      "provider": "example",
+      "comment": "example",
+      "type": "example",
+      "status": "example"
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+uploadings
+
+
+Type: ExpenseUploading[]
+Список загрузок расходов.
+Example
+        [
+  {
+    "id": 0,
+    "create_time": "2025-01-01T00:00:00Z",
+    "source_quantity": 0,
+    "provider": "example",
+    "comment": "example",
+    "type": "example",
+    "status": "example"
+  }
+]
+
+
+        
+
+
+
+
+
+ExpenseUploading
+Информация о загрузке расходов.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+comment
+
+
+Type: string
+Комментарий.
+Example: example
+
+
+
+
+create_time
+
+
+Type: string
+Время загрузки.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор загрузки.
+
+
+
+
+provider
+
+
+Type: string
+Имя провайдера данных.
+Example: example
+
+
+
+
+source_quantity
+
+
+Type: integer
+Количество строк в исходном файле.
+
+
+
+
+status
+
+
+Type: string
+Статус загрузки:
+
+UPLOADED — загрузка завершена.
+IN_PROGRESS — загрузка находится в процессе обработки.
+PROCESSED — загрузка успешно обработана.
+
+Example: example
+
+
+
+
+type
+
+
+Type: string
+Тип загрузки:
+
+EXPENSES — расходы.
+REMOVES — удаление расходов.
+
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "source_quantity": 0,
+  "provider": "example",
+  "comment": "example",
+  "type": "example",
+  "status": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

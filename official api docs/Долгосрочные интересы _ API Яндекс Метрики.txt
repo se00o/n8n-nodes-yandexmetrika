@@ -1,0 +1,32 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+interests2
+
+
+Долгосрочные интересы
+
+
+ym:s:interest2d1, ym:s:interest2d2, ym:s:interest2d3
+
+
+ym:s:visits, ym:s:users, ym:s:affinityIndexInterests2, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds
+
+
+
+

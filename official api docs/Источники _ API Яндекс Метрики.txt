@@ -1,0 +1,214 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+visits_by_client_user_id
+
+
+Визиты по UserID посетителей
+
+
+ym:s:userClientUserId
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+visits_by_user_param
+
+
+Визиты по параметрам посетителей
+
+
+ym:s:userParamsLevel1, ym:s:userParamsLevel2, ym:s:userParamsLevel3, ym:s:userParamsLevel4, ym:s:userParamsLevel5
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+search_engines
+
+
+Поисковые системы
+
+
+ym:s:SearchEngineRoot, ym:s:SearchEngine, ym:s:SearchPhrase
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_search_phrases
+
+
+Поисковые запросы
+
+
+ym:s:SearchPhrase, ym:s:SearchEngineRoot
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_sites
+
+
+Сайты
+
+
+ym:s:externalRefererPathLevel1Hash, ym:s:externalRefererPathLevel2Hash, ym:s:externalRefererPathLevel3Hash, ym:s:externalRefererPathLevel4Hash, ym:s:externalRefererHash
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_social
+
+
+Социальные сети
+
+
+ym:s:SocialNetwork, ym:s:SocialNetworkProfile
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_messenger
+
+
+Мессенджеры
+
+
+ym:s:Messenger
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_recommend
+
+
+Рекомендательные системы
+
+
+ym:s:RecommendationSystem
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_summary
+
+
+Источники, сводка
+
+
+ym:s:TrafficSource, ym:s:SourceEngine, ym:s:DirectPlatformType
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+tags_from
+
+
+Метки From
+
+
+ym:s:From
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+tags_gclid
+
+
+Метка gcl
+
+
+ym:s:HasGCLID
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds
+
+
+
+
+tags_openstat
+
+
+Метки Openstat
+
+
+ym:s:OpenstatService, ym:s:OpenstatCampaign, ym:s:OpenstatAd, ym:s:OpenstatSource
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+tags_u_t_m
+
+
+Метки UTM
+
+
+ym:s:UTMSource, ym:s:UTMMedium, ym:s:UTMCampaign, ym:s:UTMContent, ym:s:UTMTerm
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+adv_engine
+
+
+Рекламные системы
+
+
+ym:s:AdvEngine
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+

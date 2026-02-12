@@ -1,0 +1,83 @@
+
+Отключение экспорта на счетчике
+
+Отключает экспорт в Yandex Cloud на указанном счетчике. Метод доступен для владельца и редактора счетчика.
+Request
+
+DELETE
+
+    
+        https://api-metrika.yandex.net/export/v1/cloud/{ceId}/counter/{counterId}
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+ceId
+
+
+Type: integer
+Идентификатор экспорта в Yandex Cloud. Идентификатор можно получить с помощью операции Получение информации об объектах, которые экспортируются в Yandex Cloud.
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика Метрики.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "success": true
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

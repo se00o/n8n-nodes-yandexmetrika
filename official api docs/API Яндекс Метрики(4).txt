@@ -1,0 +1,290 @@
+
+Подтверждение загрузки параметров
+
+Подтверждает загрузку параметров.
+Request
+
+POST
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/user_params/uploading/{uploadingId}/confirm
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, загрузку параметров которого вы хотите подтвердить.
+
+
+
+
+uploadingId
+
+
+Type: integer
+Идентификатор загрузки параметров, которую вы хотите подтвердить.
+
+
+
+
+
+Body
+application/json
+        {
+  "uploading": {
+    "id": 0,
+    "create_time": "2025-01-01T00:00:00Z",
+    "line_quantity": 0,
+    "linked_quantity": 0,
+    "comment": "example",
+    "content_id_type": "example",
+    "action": "example",
+    "status": "example",
+    "linked_percentage": "example"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+uploading
+
+
+Type: UserParamsUploading
+Информация о загруженных параметрах посетителей.
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "line_quantity": 0,
+  "linked_quantity": 0,
+  "comment": "example",
+  "content_id_type": "example",
+  "action": "example",
+  "status": "example",
+  "linked_percentage": "example"
+}
+
+
+        
+
+
+
+
+
+UserParamsUploading
+Информация о загруженных параметрах посетителей.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+action
+
+
+Type: string
+Действие, которое необходимо выполнить:
+
+update — добавление параметров.
+delete_keys — удаление параметров.
+
+Example: example
+
+
+
+
+comment
+
+
+Type: string
+Произвольный комментарий. Количество символов не должно превышать 255.
+Min length: 0
+Max length: 255
+Example: example
+
+
+
+
+content_id_type
+
+
+Type: string
+Тип идентификаторов посетителей:
+
+user_id — идентификатор посетителя сайта, назначенный владельцем сайта.
+client_id — идентификатор посетителя сайта, назначенный Яндекс Метрикой.
+
+Example: example
+
+
+
+
+create_time
+
+
+Type: string
+Время загрузки.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор загрузки.
+
+
+
+
+line_quantity
+
+
+Type: integer
+Количество строк, прошедших валидацию при загрузке.
+
+
+
+
+linked_percentage
+
+
+Type: string
+Example: example
+
+
+
+
+linked_quantity
+
+
+Type: integer
+
+
+
+
+status
+
+
+Type: string
+Статус загрузки:
+
+is_processed — сообщает о загрузке параметров после ее подтверждения.
+processed — сообщает о корректной обработке отправленных данных.
+linkage_failure — сообщает о том, что в процессе загрузки ни один из переданных идентификаторов не удалось сопоставить с посетителем сайта.
+
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "line_quantity": 0,
+  "linked_quantity": 0,
+  "comment": "example",
+  "content_id_type": "example",
+  "action": "example",
+  "status": "example",
+  "linked_percentage": "example"
+}
+
+
+        
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "uploading": {
+    "id": 0,
+    "create_time": "2025-01-01T00:00:00Z",
+    "line_quantity": 0,
+    "linked_quantity": 0,
+    "comment": "example",
+    "content_id_type": "example",
+    "action": "example",
+    "status": "example",
+    "linked_percentage": "example"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+uploading
+
+
+Type: UserParamsUploading
+Информация о загруженных параметрах посетителей.
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "line_quantity": 0,
+  "linked_quantity": 0,
+  "comment": "example",
+  "content_id_type": "example",
+  "action": "example",
+  "status": "example",
+  "linked_percentage": "example"
+}
+
+
+        
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

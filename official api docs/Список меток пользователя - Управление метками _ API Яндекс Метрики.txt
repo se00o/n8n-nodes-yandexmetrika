@@ -1,0 +1,109 @@
+
+Список меток пользователя
+
+Возвращает список меток, созданных пользователем.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/labels
+
+
+        
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "labels": [
+    {
+      "id": 0,
+      "name": "example"
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+labels
+
+
+Type: Label[]
+Список объектов label (метки).
+Example
+        [
+  {
+    "id": 0,
+    "name": "example"
+  }
+]
+
+
+        
+
+
+
+
+
+Label
+Метка.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор метки.
+
+
+
+
+name
+
+
+Type: string
+Имя метки.
+Min length: 0
+Max length: 255
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "name": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

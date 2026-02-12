@@ -1,0 +1,46 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+deepness_depth
+
+
+Глубина просмотра
+
+
+ym:s:pageViewsInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+deepness_time
+
+
+Время на сайте
+
+
+ym:s:visitDurationInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+

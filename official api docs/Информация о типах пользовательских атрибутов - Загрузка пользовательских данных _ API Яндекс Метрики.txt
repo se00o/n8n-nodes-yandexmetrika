@@ -1,0 +1,147 @@
+
+Информация о типах пользовательских атрибутов
+
+Возвращает информацию о типах пользовательских атрибутов клиентов и заказов.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/cdp/api/v1/counter/{counterId}/schema/predefined_types
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "types": [
+    {
+      "name": "example",
+      "group": "example",
+      "humanized": "example"
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+types
+
+
+Type: AttributeType[]
+Типы атрибутов.
+Example
+        [
+  {
+    "name": "example",
+    "group": "example",
+    "humanized": "example"
+  }
+]
+
+
+        
+
+
+
+
+
+AttributeType
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+name
+
+
+Type: string
+Идентификатор типа атрибута.
+Example: example
+
+
+
+
+group
+
+
+Type: string
+Группа типа атрибута. Возможные значения:
+
+PREDEFINED — скалярный тип атрибута. Примеры значений type_name: numeric, date, datetime, email, text.
+CUSTOM_LIST — произвольный тип атрибута.
+SYSTEM_LIST — список продуктов, type_name: product.
+
+Example: example
+
+
+
+
+humanized
+
+
+Type: string
+Название типа атрибута.
+Example: example
+
+
+
+
+Example
+        {
+  "name": "example",
+  "group": "example",
+  "humanized": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

@@ -1,0 +1,88 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+sources_direct_platforms
+
+
+Директ, площадки
+
+
+ym:s:DirectPlatformType, ym:s:DirectPlatform
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_direct_platforms_types
+
+
+Площадки
+
+
+ym:s:DirectPlatformType
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_direct_summary
+
+
+Директ, сводка
+
+
+ym:s:DirectClickOrder, ym:s:DirectClickBanner, ym:s:DirectPhraseOrCond, ym:s:DirectSearchPhrase
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+sources_direct_clicks
+
+
+Директ, расходы
+
+
+ym:ad:DirectOrder, ym:ad:DirectBanner, ym:ad:DirectPhraseOrCond, ym:ad:DirectSearchPhrase
+
+
+ym:ad:users, ym:ad:ConvertedAdCost, ym:ad:bounceRate, ym:ad:pageDepth, ym:ad:avgVisitDurationSeconds, ym:ad:favoriteGoalsReaches, ym:ad:favoriteGoalsConvertedRevenue, ym:ad:favoriteGoalsUserConversionRate
+
+
+
+
+experiment_ab
+
+
+Директ, эксперименты
+
+
+ym:s:experimentAB
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+

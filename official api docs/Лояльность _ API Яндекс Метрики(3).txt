@@ -1,0 +1,74 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+loyalty_newness
+
+
+Время с первого визита
+
+
+ym:s:daysSinceFirstVisitInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+loyalty_period
+
+
+Периодичность визитов
+
+
+ym:s:userVisitsPeriodInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+loyalty_recency
+
+
+Время с предпоследнего визита
+
+
+ym:s:daysSincePreviousVisitInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+loyalty_visits
+
+
+Общее число визитов
+
+
+ym:s:userVisitsInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+

@@ -1,0 +1,272 @@
+
+
+
+Удаляет загруженные в Метрику данные о расходах.
+Примечание
+Данные Директа удалить невозможно.Данные передаются как multipart/form-data в параметре file, в формате CSV — укажите, какую именно информацию нужно удалить.
+Обязательные колонки:
+
+Date — строка, дата в формате YYYY-MM-DD или диапазон дат в формате YYYY-MM-DD/YYYY-MM-DD.
+
+Необязательные колонки:
+
+UTMSource — строка, значение метки utm_source.
+UTMMedium — строка, значение метки utm_medium.
+UTMCampaign — строка, значение метки utm_campaign.
+UTMTerm — строка, значение метки utm_term.
+UTMContent — строка, значение метки utm_content.
+TrafficSource — источник трафика первого уровня. Доступные значения описаны в таблице.
+TrafficSourceDetail — источник трафика второго уровня. Доступные значения описаны в таблице.
+
+Примечание
+Значения UTM-меток регистрозависимые. Регистр должен совпадать с тем, в котором значение было указано при загрузке данных.Request
+
+POST
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/expense/delete
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, для которого вы хотите удалить данные.
+
+
+
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+comment
+
+
+Type: string
+Комментарий.
+Example: ``
+
+
+
+
+provider
+
+
+Type: string
+Название провайдера данных, которое могло быть передано при загрузке расходов по API. Если значение параметра не указано, будут удалены данные для всех провайдеров по заданным в загруженном файле условиям.
+Example: ``
+
+
+
+
+
+Body
+multipart/form-data
+
+
+
+Name
+
+
+Description
+
+
+
+
+file
+
+
+Type: string
+Example: example
+
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "uploading": {
+    "id": 0,
+    "create_time": "2025-01-01T00:00:00Z",
+    "source_quantity": 0,
+    "provider": "example",
+    "comment": "example",
+    "type": "example",
+    "status": "example"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+uploading
+
+
+Type: ExpenseUploading
+Информация о загрузке расходов.
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "source_quantity": 0,
+  "provider": "example",
+  "comment": "example",
+  "type": "example",
+  "status": "example"
+}
+
+
+        
+
+
+
+
+
+ExpenseUploading
+Информация о загрузке расходов.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+comment
+
+
+Type: string
+Комментарий.
+Example: example
+
+
+
+
+create_time
+
+
+Type: string
+Время загрузки.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор загрузки.
+
+
+
+
+provider
+
+
+Type: string
+Имя провайдера данных.
+Example: example
+
+
+
+
+source_quantity
+
+
+Type: integer
+Количество строк в исходном файле.
+
+
+
+
+status
+
+
+Type: string
+Статус загрузки:
+
+UPLOADED — загрузка завершена.
+IN_PROGRESS — загрузка находится в процессе обработки.
+PROCESSED — загрузка успешно обработана.
+
+Example: example
+
+
+
+
+type
+
+
+Type: string
+Тип загрузки:
+
+EXPENSES — расходы.
+REMOVES — удаление расходов.
+
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "source_quantity": 0,
+  "provider": "example",
+  "comment": "example",
+  "type": "example",
+  "status": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

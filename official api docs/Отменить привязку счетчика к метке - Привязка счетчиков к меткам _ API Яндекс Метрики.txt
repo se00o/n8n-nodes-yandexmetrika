@@ -1,0 +1,77 @@
+
+Отменить привязку счетчика к метке
+
+Отменяет привязку указанного счетчика к заданной метке.
+Request
+
+DELETE
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/label/{labelId}
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, привязку которого к метке вы хотите отменить.
+
+
+
+
+labelId
+
+
+Type: integer
+Идентификатор метки, привязку к которой вы хотите отменить.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

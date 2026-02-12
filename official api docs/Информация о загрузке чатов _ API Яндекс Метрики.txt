@@ -1,0 +1,204 @@
+Возвращает подробности по конкретной загрузке офлайн-конверсий, включая чаты, по ее ID. Используется для проверки статуса обработки и количества принятых строк.
+Request
+
+    
+        GET https://api-metrika.yandex.net/management/v1/counter/{counterId}/offline_conversions/uploading/{uploadingId}
+
+
+        
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId*
+
+
+Type: integer
+Идентификатор счетчика, для которого вы хотите получить список загрузок офлайн-конверсий, включая чаты.
+Example: 2215573
+
+
+
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+limit
+
+
+Type: integer
+Default: 10000
+
+
+
+
+offset
+
+
+Type: integer
+Default: 0
+
+
+
+
+Responses
+200 OK
+OK
+Body
+application/json
+        {
+    "uploadings": [
+        {
+            "id": 0,
+            "create_time": "2022-12-29T18:02:01Z",
+            "source_quantity": 0,
+            "line_quantity": 0,
+            "comment": "string",
+            "type": "string",
+            "client_id_type": "USER_ID",
+            "status": "string"
+        }
+    ]
+}
+
+
+        
+OfflineConversionUploading
+Информация о загрузке офлайн-конверсий.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+client_id_type
+
+
+Type: string
+Тип идентификаторов посетителей. Возможные значения:
+
+
+USER_ID — идентификатор посетителя сайта, назначенный владельцем сайта.
+
+
+CLIENT_ID — идентификатор посетителя сайта, назначенный Яндекс Метрикой.
+
+
+YCLID — идентификатор клика по рекламному объявлению Яндекс Директа, назначенный Яндекс Директом.
+
+
+Example: USER_ID
+
+
+
+
+comment
+
+
+Type: string
+Произвольный комментарий. Количество символов не должно превышать 255.
+Min length: 0
+Max length: 255
+
+
+
+
+create_time
+
+
+Type: string
+Время загрузки.
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор загрузки.
+
+
+
+
+line_quantity
+
+
+Type: integer
+Количество строк, прошедших валидацию при загрузке.
+
+
+
+
+source_quantity
+
+
+Type: integer
+Количество строк в исходном файле.
+
+
+
+
+status
+
+
+Type: string
+Статус загрузки:
+
+
+PREPARED — загрузка подготовлена.
+
+
+UPLOADED — загрузка завершена.
+
+
+EXPORTED — загрузка экспортирована.
+
+
+MATCHED — произведено сопоставление идентификаторов событий.
+
+
+PROCESSED — загрузка успешно обработана.
+
+
+LINKAGE_FAILURE — не удалось сопоставить ни один идентификатор посетителя. Если передана информация о статических звонках, они не будут привязаны к визитам в Яндекс Метрике, но будут доступны в отчетах по звонкам.
+
+
+
+
+
+
+string
+
+
+Type: string
+
+
+
+
+обязательный параметр

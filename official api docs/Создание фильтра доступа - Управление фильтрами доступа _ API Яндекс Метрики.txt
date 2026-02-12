@@ -1,0 +1,229 @@
+
+Создание фильтра доступа
+
+Создает фильтр доступа с заданными параметрами. Подробнее о фильтрах доступа в статье.
+Request
+
+POST
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/access_filters
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+
+Body
+application/json
+        {
+  "access_filter": {
+    "id": 0,
+    "counter_id": 0,
+    "name": "example",
+    "expression": "example",
+    "interface_value": "example",
+    "create_time": "2025-01-01T00:00:00Z"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+access_filter
+
+
+Type: AccessFilterDto
+Фильтр доступа.
+Example
+        {
+  "id": 0,
+  "counter_id": 0,
+  "name": "example",
+  "expression": "example",
+  "interface_value": "example",
+  "create_time": "2025-01-01T00:00:00Z"
+}
+
+
+        
+
+
+
+
+
+AccessFilterDto
+Фильтр доступа.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counter_id
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+create_time
+
+
+Type: string
+Время создания фильтра доступа в формате yyyy-MM-dd'T'HH:mm:ssXXX.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+expression
+
+
+Type: string
+Выражение, которое соответствует значению параметра filters.
+Min length: 1
+Max length: 65535
+Example: example
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор фильтра доступа.
+
+
+
+
+interface_value
+
+
+Type: string
+Min length: 1
+Max length: 65535
+Example: example
+
+
+
+
+name
+
+
+Type: string
+Название фильтра доступа.
+Min length: 1
+Max length: 255
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "counter_id": 0,
+  "name": "example",
+  "expression": "example",
+  "interface_value": "example",
+  "create_time": "2025-01-01T00:00:00Z"
+}
+
+
+        
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "access_filter": {
+    "id": 0,
+    "counter_id": 0,
+    "name": "example",
+    "expression": "example",
+    "interface_value": "example",
+    "create_time": "2025-01-01T00:00:00Z"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+access_filter
+
+
+Type: AccessFilterDto
+Фильтр доступа.
+Example
+        {
+  "id": 0,
+  "counter_id": 0,
+  "name": "example",
+  "expression": "example",
+  "interface_value": "example",
+  "create_time": "2025-01-01T00:00:00Z"
+}
+
+
+        
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

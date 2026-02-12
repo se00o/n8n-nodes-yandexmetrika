@@ -1,0 +1,46 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+orders_sources
+
+
+Источники заказов из CRM
+
+
+ym:s:TrafficSource, ym:s:SourceEngine
+
+
+ym:s:visits, ym:s:cdpOrdersAllOrders, ym:s:cdpOrdersConversionIntoOrder, ym:s:cdpOrdersPayed, ym:s:cdpOrdersConversionIntoPayment, ym:s:cdpOrdersRevenue, ym:s:cdpOrdersAverageCheque
+
+
+
+
+sources_expenses_and_roi
+
+
+Окупаемость рекламы
+
+
+ym:ev:ExpenseSource, ym:ev:ExpenseCampaign, ym:ev:ExpenseTerm, ym:ev:ExpenseContent
+
+
+ym:ev:expenses, ym:ev:visits, ym:ev:cdpOrdersPayed, ym:ev:cdpOrdersProfit, ym:ev:cdpOrdersAverageCheque, ym:ev:cdpOrdersROI, ym:ev:cdpOrdersCPA, ym:ev:cdpOrdersCPO, ym:ev:expenseCPC
+
+
+
+

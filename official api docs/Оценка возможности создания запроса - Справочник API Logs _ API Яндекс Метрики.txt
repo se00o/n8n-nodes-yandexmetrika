@@ -1,0 +1,218 @@
+
+Оценка возможности создания запроса
+
+Оценивает возможность создания запроса логов по его примерному размеру.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/logrequests/evaluate
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+date1
+
+
+Type: string
+Первый день.
+Example: 2016-01-01
+
+
+
+
+date2
+
+
+Type: string
+Последний день (не может быть текущим днем).
+Example: 2016-01-31
+
+
+
+
+fields
+
+
+Type: string
+Список полей через запятую.
+Example: ym:pv:dateTime,ym:pv:referer
+
+
+
+
+source
+
+
+Type: string
+Источник логов.
+Источник логов. Возможные значения:
+
+hits — события.
+visits — визиты.
+
+Example: hits
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "log_request_evaluation": {
+    "possible": true,
+    "expected_size": 0,
+    "max_possible_day_quantity": 0,
+    "log_request_sum_max_size": 0,
+    "log_request_sum_size": 0
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+log_request_evaluation
+
+
+Type: LogRequestEvaluation
+Оценка возможности создания запросов логов.
+Example
+        {
+  "possible": true,
+  "expected_size": 0,
+  "max_possible_day_quantity": 0,
+  "log_request_sum_max_size": 0,
+  "log_request_sum_size": 0
+}
+
+
+        
+
+
+
+
+
+LogRequestEvaluation
+Оценка возможности создания запросов логов.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+expected_size
+
+
+Type: integer
+Ожидаемый размер запроса логов за указанный период
+
+
+
+
+log_request_sum_max_size
+
+
+Type: integer
+Максимальный суммарный размер подготовленных неудаленных запросов логов
+
+
+
+
+log_request_sum_size
+
+
+Type: integer
+Текущий суммарный размер подготовленных запросов логов
+
+
+
+
+max_possible_day_quantity
+
+
+Type: integer
+Максимальное количество дней периода, который можно указать в запросах логов, с учетом текущей квоты.
+
+
+
+
+possible
+
+
+Type: boolean
+Возможность создания запроса логов за указанный период.
+
+
+
+
+Example
+        {
+  "possible": true,
+  "expected_size": 0,
+  "max_possible_day_quantity": 0,
+  "log_request_sum_max_size": 0,
+  "log_request_sum_size": 0
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

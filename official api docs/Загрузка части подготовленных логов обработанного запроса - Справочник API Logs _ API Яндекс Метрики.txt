@@ -1,0 +1,65 @@
+
+Загрузка части подготовленных логов обработанного запроса
+
+Загружает часть подготовленных логов обработанного запроса.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/logrequest/{requestId}/part/{partNumber}/download
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+partNumber
+
+
+Type: integer
+Номер части подготовленных логов обработанного запроса.
+
+
+
+
+requestId
+
+
+Type: integer
+Идентификатор запроса логов.
+
+
+
+
+Responses
+
+200 OK
+OK
+Body
+application/json
+Type: string
+Format: binary
+
+
+No longer supported, please use an alternative and newer version.

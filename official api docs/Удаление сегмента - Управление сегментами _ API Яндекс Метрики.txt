@@ -1,0 +1,77 @@
+
+Удаление сегмента
+
+Удаляет указанный сегмент.
+Request
+
+DELETE
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/apisegment/segment/{segmentId}
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика.
+
+
+
+
+segmentId
+
+
+Type: integer
+Идентификатор сегмента, который вы хотите удалить.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

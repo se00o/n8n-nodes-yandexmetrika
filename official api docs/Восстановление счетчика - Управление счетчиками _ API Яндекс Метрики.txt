@@ -1,0 +1,74 @@
+
+Восстановление счетчика
+
+Восстанавливает удаленный счетчик.
+Request
+
+POST
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/undelete
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+идентификатор счетчика, который вы хотите восстановить.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "success": true
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

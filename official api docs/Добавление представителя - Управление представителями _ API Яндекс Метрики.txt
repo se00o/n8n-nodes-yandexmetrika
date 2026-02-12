@@ -1,0 +1,177 @@
+
+Добавление представителя
+
+Добавляет логин пользователя в список представителей для текущего аккаунта.
+Request
+
+POST
+
+    
+        https://api-metrika.yandex.net/management/v1/delegates
+
+
+        
+
+
+Body
+application/json
+        {
+  "delegate": {
+    "user_login": "example",
+    "uid": 0,
+    "created_at": "2025-01-01T00:00:00Z",
+    "comment": "example"
+  }
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+delegate
+
+
+Type: DelegateE
+Example
+        {
+  "user_login": "example",
+  "uid": 0,
+  "created_at": "2025-01-01T00:00:00Z",
+  "comment": "example"
+}
+
+
+        
+
+
+
+
+
+DelegateE
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+user_login
+
+
+Type: string
+Логин пользователя, которому необходимо предоставить полный доступ к аккаунту текущего пользователя.
+Min length: 1
+Example: example
+
+
+
+
+comment
+
+
+Type: string
+Произвольный комментарий. Количество символов не должно превышать 255.
+Min length: 0
+Max length: 255
+Example: example
+
+
+
+
+created_at
+
+
+Type: string
+Дата предоставления доступа в формате YYYY-MM-DD'T'hh:mm:ssZ.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+uid
+
+
+Type: integer
+
+
+
+
+Example
+        {
+  "user_login": "example",
+  "uid": 0,
+  "created_at": "2025-01-01T00:00:00Z",
+  "comment": "example"
+}
+
+
+        
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "delegates": [
+    {
+      "user_login": "example",
+      "uid": 0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "comment": "example"
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+delegates
+
+
+Type: DelegateE[]
+Список представителей, которым предоставлен полный доступ к аккаунту текущего пользователя.
+Example
+        [
+  {
+    "user_login": "example",
+    "uid": 0,
+    "created_at": "2025-01-01T00:00:00Z",
+    "comment": "example"
+  }
+]
+
+
+        
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

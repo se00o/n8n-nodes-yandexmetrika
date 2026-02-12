@@ -1,0 +1,60 @@
+
+
+
+
+Шаблон
+
+
+Отчет
+
+
+Группировки
+
+
+Метрики
+
+
+
+
+age
+
+
+Возраст
+
+
+ym:s:ageInterval
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:pageviews, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+
+age_gender
+
+
+Пол и возраст
+
+
+ym:s:ageInterval, ym:s:gender
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds
+
+
+
+
+gender
+
+
+Пол
+
+
+ym:s:gender
+
+
+ym:s:visits, ym:s:users, ym:s:bounceRate, ym:s:pageDepth, ym:s:avgVisitDurationSeconds, ym:s:favoriteGoalsReaches, ym:s:favoriteGoalsConvertedRevenue, ym:s:favoriteGoalsUserConversionRate
+
+
+
+

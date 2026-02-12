@@ -1,0 +1,142 @@
+
+Список доступных клиентов
+
+Возвращает данные о клиентах Яндекс Директа, к кампаниям которых есть доступ у владельца счетчика Метрики.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/clients
+
+
+        
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counters
+
+
+Type: integer[]
+Идентификатор счетчика Яндекс Метрики. Вы можете указать несколько счетчиков через запятую.
+Example: 2215573
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "clients": [
+    {
+      "id": 0,
+      "name": "example",
+      "chief_login": "example"
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+clients
+
+
+Type: Client[]
+Example
+        [
+  {
+    "id": 0,
+    "name": "example",
+    "chief_login": "example"
+  }
+]
+
+
+        
+
+
+
+
+
+Client
+Список клиентов Яндекс Директа, к кампаниям которых есть доступ у владельца счетчика Метрики.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+chief_login
+
+
+Type: string
+Логин главного представителя клиента в Директе. Может использоваться для формирования отчета Директ-расходы.
+Example: example
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор клиента Директа.
+
+
+
+
+name
+
+
+Type: string
+Имя клиента, указанное в настройках Директа.
+Example: example
+
+
+
+
+Example
+        {
+  "id": 0,
+  "name": "example",
+  "chief_login": "example"
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

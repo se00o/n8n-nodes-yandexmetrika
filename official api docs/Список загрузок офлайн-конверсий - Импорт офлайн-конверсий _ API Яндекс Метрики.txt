@@ -1,0 +1,306 @@
+
+Список загрузок офлайн-конверсий
+
+Возвращает список загрузок офлайн-конверсий.
+Request
+
+GET
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/offline_conversions/uploadings
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, для которого вы хотите получить список загрузок офлайн-конверсий.
+
+
+
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+limit
+
+
+Type: integer
+Default: 10000
+
+
+
+
+offset
+
+
+Type: integer
+Default: 0
+
+
+
+
+type
+
+
+Type: string
+Тип офлайн-конверсии.
+Возможные значения:
+
+BASIC — тип по умолчанию;
+CALLS — звонки;
+CHATS — чаты.
+
+Default: BASIC
+Example: BASIC
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+        {
+  "uploadings": [
+    {
+      "id": 0,
+      "create_time": "2025-01-01T00:00:00Z",
+      "source_quantity": 0,
+      "line_quantity": 0,
+      "comment": "example",
+      "type": "BASIC",
+      "client_id_type": "USER_ID",
+      "status": "example",
+      "goal_not_found_quantity": 0,
+      "user_not_found_quantity": 0,
+      "linked_quantity": 0
+    }
+  ]
+}
+
+
+        
+
+
+
+Name
+
+
+Description
+
+
+
+
+uploadings
+
+
+Type: OfflineConversionUploading[]
+Example
+        [
+  {
+    "id": 0,
+    "create_time": "2025-01-01T00:00:00Z",
+    "source_quantity": 0,
+    "line_quantity": 0,
+    "comment": "example",
+    "type": "BASIC",
+    "client_id_type": "USER_ID",
+    "status": "example",
+    "goal_not_found_quantity": 0,
+    "user_not_found_quantity": 0,
+    "linked_quantity": 0
+  }
+]
+
+
+        
+
+
+
+
+
+OfflineConversionUploading
+Информация о загрузке офлайн-конверсий.
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+client_id_type
+
+
+Type: string
+Тип идентификаторов посетителей.
+Возможные значения:
+
+USER_ID — идентификатор посетителя сайта, назначенный владельцем сайта.
+CLIENT_ID — идентификатор посетителя сайта, назначенный Яндекс Метрикой.
+YCLID — идентификатор клика по рекламному объявлению Яндекс Директа, назначенный Яндекс Директом.
+
+Example: USER_ID
+
+
+
+
+comment
+
+
+Type: string
+Произвольный комментарий. Количество символов не должно превышать 255.
+Min length: 0
+Max length: 255
+Example: example
+
+
+
+
+create_time
+
+
+Type: string
+Время загрузки.
+Example: 2025-01-01T00:00:00Z
+
+
+
+
+goal_not_found_quantity
+
+
+Type: integer
+
+
+
+
+id
+
+
+Type: integer
+Идентификатор загрузки.
+
+
+
+
+line_quantity
+
+
+Type: integer
+Количество строк, прошедших валидацию при загрузке.
+
+
+
+
+linked_quantity
+
+
+Type: integer
+
+
+
+
+source_quantity
+
+
+Type: integer
+Количество строк в исходном файле.
+
+
+
+
+status
+
+
+Type: string
+Статус загрузки:
+
+PREPARED — загрузка подготовлена.
+UPLOADED — загрузка завершена.
+EXPORTED — загрузка экспортирована.
+MATCHED — произведено сопоставление идентификаторов событий.
+PROCESSED — загрузка успешно обработана.
+LINKAGE_FAILURE — не удалось сопоставить ни один идентификатор посетителя. Если передана информация о статических звонках, они не будут привязаны к визитам в Метрике, но будут доступны в отчетах по звонкам.
+
+Example: example
+
+
+
+
+type
+
+
+Type: string
+Возможные значения:
+
+BASIC — тип по умолчанию;
+CALLS — звонки;
+CHATS — чаты.
+
+Example: BASIC
+
+
+
+
+user_not_found_quantity
+
+
+Type: integer
+
+
+
+
+Example
+        {
+  "id": 0,
+  "create_time": "2025-01-01T00:00:00Z",
+  "source_quantity": 0,
+  "line_quantity": 0,
+  "comment": "example",
+  "type": "BASIC",
+  "client_id_type": "USER_ID",
+  "status": "example",
+  "goal_not_found_quantity": 0,
+  "user_not_found_quantity": 0,
+  "linked_quantity": 0
+}
+
+
+        
+
+
+No longer supported, please use an alternative and newer version.Была ли статья полезна?

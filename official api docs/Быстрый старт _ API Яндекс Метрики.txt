@@ -1,0 +1,124 @@
+
+        curl -i -X GET 'https://api-metrika.yandex.net/management/v1/counters' \
+-H 'Authorization: OAuth 05dd3dd8...'
+
+
+        
+        {
+  "rows": 2,
+  "counters": [
+    {
+      "id": 880000,
+      "status": "Active",
+      "owner_login": "example-developer",
+      "code_status": "CS_ERR_UNKNOWN",
+      "activity_status": "low",
+      "name": "counter_option test example-developer",
+      "type": "simple",
+      "favorite": 0,
+      "hide_address": 0,
+      "pro": 0,
+      "permission": "view",
+      "webvisor": {
+        "arch_enabled": 0,
+        "arch_type": "none",
+        "load_player_type": "proxy",
+        "wv_version": 2,
+        "allow_wv2": true,
+        "notify_wv2": false,
+        "wv_forms": 1
+      },
+      "code_options": {
+        "async": 1,
+        "informer": {
+          "enabled": 0,
+          "type": "ext",
+          "size": 3,
+          "indicator": "pageviews",
+          "color_start": "FFFFFFFF",
+          "color_end": "EFEFEFFF",
+          "color_text": 0,
+          "color_arrow": 1
+        },
+        "visor": 0,
+        "track_hash": 0,
+        "xml_site": 0,
+        "clickmap": 1,
+        "in_one_line": 0,
+        "ecommerce": 0,
+        "alternative_cdn": 0,
+        "ecommerce_object": "dataLayer",
+        "ytm": false
+      },
+      "create_time": "2022-03-25T15:59:52+03:00",
+      "time_zone_name": "Europe/Moscow",
+      "time_zone_offset": 180,
+      "partner_id": 0,
+      "site": "example-developer.ru",
+      "site2": {
+        "site": "example-developer.ru",
+        "domain": "example-developer.ru"
+      },
+      "gdpr_agreement_accepted": 0,
+      "delete_guest_allowed": 1
+    },
+    {
+      "id": 87686941,
+      "status": "Active",
+      "owner_login": "example-manager",
+      "code_status": "CS_ERR_UNKNOWN",
+      "activity_status": "low",
+      "name": "example-manager_1",
+      "type": "simple",
+      "favorite": 0,
+      "hide_address": 0,
+      "pro": 0,
+      "permission": "edit",
+      "webvisor": {
+        "arch_enabled": 0,
+        "arch_type": "none",
+        "load_player_type": "proxy",
+        "wv_version": 2,
+        "allow_wv2": true,
+        "notify_wv2": false,
+        "wv_forms": 1
+      },
+      "code_options": {
+        "async": 1,
+        "informer": {
+          "enabled": 0,
+          "type": "ext",
+          "size": 3,
+          "indicator": "pageviews",
+          "color_start": "FFFFFFFF",
+          "color_end": "EFEFEFFF",
+          "color_text": 0,
+          "color_arrow": 1
+        },
+        "visor": 0,
+        "track_hash": 0,
+        "xml_site": 0,
+        "clickmap": 1,
+        "in_one_line": 0,
+        "ecommerce": 0,
+        "alternative_cdn": 0,
+        "ecommerce_object": "dataLayer",
+        "ytm": false
+      },
+      "create_time": "2022-03-02T16:06:27+03:00",
+      "time_zone_name": "Europe/Moscow",
+      "time_zone_offset": 180,
+      "partner_id": 0,
+      "site": "example-manager.ru",
+      "site2": {
+        "site": "example-manager.ru",
+        "domain": "example-manager.ru"
+      },
+      "gdpr_agreement_accepted": 0,
+      "delete_guest_allowed": 1
+    }
+  ]
+}
+
+
+        

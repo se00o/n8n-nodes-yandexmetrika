@@ -1,0 +1,33 @@
+
+Передача целей: в колонке goals цели должны быть в формате goal_action1[:price1],goal_action2[:price2].
+Передача товаров: в колонке products товары должны быть в формате Ноутбук TGDD12:1,Ноутбук TGD123:2. Сначала укажите товар, после — его количество.
+
+Если передаете несколько целей/товаров, в качестве разделителя используйте точку с запятой (delimiter_type=SEMICOLON).
+
+    
+        POST https://api-metrika.yandex.net/cdp/api/v1/counter/2215573/data/orders/csv?
+    merge_mode=SAVE&
+    columns_mapping=
+        "id":"ИД",
+        "client_uniq_id":"ИД клиента",
+        "client_type":"Тип клиента",
+        "order_status":"Статус",
+        "create_date_time":"Дата создания",
+        "revenue":"Сумма",
+        "goals":"Цели"&
+    delimiter_type=COMMA
+    Content-Type: multipart/form-data; boundary=------------------------7zDUQOAIAE9hEWoV
+    Context-Length: TBD
+
+    --------------------------7zDUQOAIAE9hEWoV
+    Content-Disposition: form-data; name="file"; filename="data.csv"
+    Content-Type: text/csv
+
+    ИД,ИД клиента,Тип клиента,Статус,Дата создания,Сумма,Цели
+    100,11,CONTACT,paid,2020-06-11 12:30:00,43089.54,goal_action_id_1:1000
+    101,42,CONTACT,paid,2019-10-11 09:10:00,109999,goal_action_id_2
+    102,42,CONTACT,created,2020-12-24 12:30:00,1004.17,goal_action_id_3:500
+    --------------------------7zDUQOAIAE9hEWoV--
+
+
+        

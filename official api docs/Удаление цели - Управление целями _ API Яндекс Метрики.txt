@@ -1,0 +1,77 @@
+
+Удаление цели
+
+Удаляет цель счетчика.
+Request
+
+DELETE
+
+    
+        https://api-metrika.yandex.net/management/v1/counter/{counterId}/goal/{goalId}
+
+
+        
+
+Path parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+counterId
+
+
+Type: integer
+Идентификатор счетчика, цель которого вы хотите удалить.
+
+
+
+
+goalId
+
+
+Type: integer
+Идентификатор цели, которую вы хотите удалить.
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.

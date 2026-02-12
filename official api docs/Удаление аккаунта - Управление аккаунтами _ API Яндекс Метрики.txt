@@ -1,0 +1,70 @@
+
+Удаление аккаунта
+
+Удаляет логин пользователя из списка аккаунтов, представителем которых является текущий пользователь.
+Примечание
+При удалении логина из списка аккаунтов полный доступ к аккаунту будет аннулирован.Request
+
+DELETE
+
+    
+        https://api-metrika.yandex.net/management/v1/account
+
+
+        
+
+Query parameters
+
+
+
+
+Name
+
+
+Description
+
+
+
+
+user_login
+
+
+Type: string
+Логин пользователя из Яндекс Паспорта, которого необходимо удалить из списка аккаунтов для текущего пользователя.
+Example: ``
+
+
+
+
+Responses
+
+200 OK
+OK
+
+Body
+application/json
+
+
+
+Name
+
+
+Description
+
+
+
+
+success
+
+
+Type: boolean
+Результат выполнения операции.
+Default: true
+
+
+
+
+
+
+
+No longer supported, please use an alternative and newer version.
